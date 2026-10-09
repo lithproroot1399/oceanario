@@ -1,6 +1,6 @@
 import NextAuth from "next-auth"
 import { PrismaAdapter } from "@auth/prisma-adapter"
-import { prisma } from "@/lib/prisma" // ajuste o caminho se necessário
+import { prisma } from "@/lib/prisma"
 import GitHub from "next-auth/providers/github"
 import Google from "next-auth/providers/google"
 import Credentials from "next-auth/providers/credentials"
@@ -10,22 +10,27 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
   adapter: PrismaAdapter(prisma),
   providers: [
     Google({
-      clientId: process.env.AUTH_GOOGLE_ID || "",
-      clientSecret: process.env.AUTH_GOOGLE_SECRET || "",
+      clientId: process.env.AUTH_GOOGLE_ID,
+      clientSecret: process.env.AUTH_GOOGLE_SECRET,
     }),
     GitHub({
-      clientId: process.env.AUTH_GITHUB_ID || "",
-      clientSecret: process.env.AUTH_GITHUB_SECRET || "",
+      clientId: process.env.AUTH_GITHUB_ID,
+      clientSecret: process.env.AUTH_GITHUB_SECRET,
     }),
     Credentials({
+      name: "credentials",
+      credentials: {
+        email: { label: "Email", type: "email" },
+        password: { label: "Password", type: "password" }
+      },
       async authorize(credentials) {
         if (!credentials?.email || !credentials?.password) return null
 
-        // Procura o utilizador na DB via Prisma
         const user = await prisma.user.findUnique({
           where: { email: credentials.email as string },
         })
 
+        // Importante: garante que a password existe (contas Google/GitHub não têm password na BD)
         if (!user || !user.password) return null
 
         const isValid = await bcrypt.compare(
@@ -33,13 +38,36 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
           user.password
         )
 
-        return isValid ? user : null
+        if (!isValid) return null
+
+        // Retorna o objeto do utilizador retirando dados sensíveis como a password hash
+        return {
+          id: user.id,
+          name: user.name,
+          email: user.email,
+          image: user.image,
+        }
       },
     }),
   ],
-  session: { strategy: "jwt" }, // Obrigatório ao usar Credentials
+  session: { 
+    strategy: "jwt" // Correto! Obrigatório para conviver com Credentials
+  },
   callbacks: {
-    redirect({ baseUrl }) {
+    // 💡 Dica Extra: Injetar o ID do utilizador no Token e na Sessão
+    async jwt({ token, user }) {
+      if (user) {
+        token.id = user.id
+      }
+      return token
+    },
+    async session({ session, token }) {
+      if (session.user) {
+        session.user.id = token.id as string
+      }
+      return session
+    },
+    async redirect({ baseUrl }) {
       return baseUrl
     },
   },
