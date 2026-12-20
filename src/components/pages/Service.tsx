@@ -11,6 +11,7 @@ import { FaNetworkWired } from "react-icons/fa6"
 import { RiDashboard2Fill } from "react-icons/ri"
 import { GiAquarium } from "react-icons/gi"
 import { AiFillPrinter } from "react-icons/ai"
+import { AiOutlineApple } from "react-icons/ai";
 import { IoHome } from "react-icons/io5"
 
 export default function Service() {
@@ -44,7 +45,7 @@ export default function Service() {
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
-            <FaDropbox className="size-10 text-blue-500" />
+            <AiOutlineApple className="size-10 text-blue-500" />
             <span className="text-xl font-semibold">DROPBOX</span>
           </a>
 
