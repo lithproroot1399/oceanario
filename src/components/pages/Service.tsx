@@ -11,8 +11,11 @@ import { FaNetworkWired } from "react-icons/fa6"
 import { RiDashboard2Fill } from "react-icons/ri"
 import { GiAquarium } from "react-icons/gi"
 import { AiFillPrinter } from "react-icons/ai"
+<<<<<<< HEAD
 import { AiOutlineApple } from "react-icons/ai";
 import { IoHome } from "react-icons/io5"
+=======
+>>>>>>> e1d52bc2ff5fe2e64673e22fc4148f56f29870c3
 
 export default function Service() {
   return (
@@ -122,7 +125,6 @@ export default function Service() {
                 height={80}
                 priority
               />
-              
             </div>
 
             {/* Substituição da Imagem pelo Vídeo */}
