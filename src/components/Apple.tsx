@@ -3,13 +3,15 @@
 // biome-ignore assist/source/organizeImports: <explanation>
 import Image from "next/image"
 
+import { LuSettings } from "react-icons/lu"
+import { GrAppleAppStore } from "react-icons/gr"
+import { LuUserSearch } from "react-icons/lu"
+import { RiMacbookFill } from "react-icons/ri"
+import { TbDeviceIpad } from "react-icons/tb"
 import { FaPhotoVideo } from "react-icons/fa"
 import { MdRoomPreferences } from "react-icons/md"
-import { BsGlobeAmericas } from "react-icons/bs"
 import { ImFilm } from "react-icons/im"
-import { IoHome, IoLockOpen } from "react-icons/io5"
-import { MdOutlineElectricCar } from "react-icons/md"
-import { RxGlobe } from "react-icons/rx"
+import { IoHome } from "react-icons/io5"
 import { IoStorefrontOutline } from "react-icons/io5"
 import { TbLicense } from "react-icons/tb"
 
@@ -19,13 +21,13 @@ export default function Apple() {
       <div className="mx-auto flex flex-col gap-6 md:flex-row max-w-7xl">
         <aside className="w-full rounded-3xl bg-white p-6 shadow-lg md:w-1/3">
           <a
-            href="http://10.2.1.122:8100/index.html#!/login"
+            href="https://intune.microsoft.com/#view/Microsoft_Intune_DeviceSettings/DevicesIosMenu/~/iosDevices"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
-            <IoLockOpen className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">SALTO</span>
+            <TbDeviceIpad className="size-10 text-blue-500" />
+            <span className="text-xl font-semibold">IPAD</span>
           </a>
           <a
             href="https://evmanager.efimob.com/login"
@@ -33,8 +35,8 @@ export default function Apple() {
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
-            <MdOutlineElectricCar className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">EFIMOB</span>
+            <RiMacbookFill className="size-10 text-blue-500" />
+            <span className="text-xl font-semibold">MACBOOK</span>
           </a>
 
           <a
@@ -43,8 +45,8 @@ export default function Apple() {
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
-            <BsGlobeAmericas className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">MYTHO</span>
+            <LuUserSearch className="size-10 text-blue-500" />
+            <span className="text-xl font-semibold">USER-S</span>
           </a>
 
           <a
@@ -53,8 +55,8 @@ export default function Apple() {
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
-            <RxGlobe className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">OMINIA</span>
+            <GrAppleAppStore className="size-10 text-blue-500" />
+            <span className="text-xl font-semibold">APLICAÇÕES</span>
           </a>
 
           <a
@@ -63,8 +65,8 @@ export default function Apple() {
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
-            <IoStorefrontOutline className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">LOJA</span>
+            <LuSettings className="size-10 text-blue-500" />
+            <span className="text-xl font-semibold">CONFIGURAÇÕES</span>
           </a>
 
           <a
