@@ -1,8 +1,9 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  typescript: {
-    // ATENÇÃO: Isto permite que o build termine com sucesso mesmo com erros de TypeScript.
-    ignoreBuildErrors: true,
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  experimental: {
+    // Remova esta linha ou mude para true:
+    turbopackFileSystemCacheForDev: true,
   },
 }
 

@@ -11,11 +11,8 @@ import { FaNetworkWired } from "react-icons/fa6"
 import { RiDashboard2Fill } from "react-icons/ri"
 import { GiAquarium } from "react-icons/gi"
 import { AiFillPrinter } from "react-icons/ai"
-<<<<<<< HEAD
-import { AiOutlineApple } from "react-icons/ai";
+import { AiOutlineApple } from "react-icons/ai"
 import { IoHome } from "react-icons/io5"
-=======
->>>>>>> e1d52bc2ff5fe2e64673e22fc4148f56f29870c3
 
 export default function Service() {
   return (
@@ -43,13 +40,13 @@ export default function Service() {
           </a>
 
           <a
-            href="https://www.dropbox.com/home"
+            href="/apple"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
             <AiOutlineApple className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">DROPBOX</span>
+            <span className="text-xl font-semibold">APPLE</span>
           </a>
 
           <a
