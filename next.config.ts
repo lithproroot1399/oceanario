@@ -1,10 +1,11 @@
-import type { NextConfig } from 'next'
+import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   experimental: {
-    // Remova esta linha ou mude para true:
-    turbopackFileSystemCacheForDev: true,
+    turbopackFileSystemCacheForDev: false,
+    // Se também ocorrer durante o `next build`, adicione:
+    turbopackFileSystemCacheForBuild: false,
   },
-}
+};
 
-export default nextConfig
+export default nextConfig;
