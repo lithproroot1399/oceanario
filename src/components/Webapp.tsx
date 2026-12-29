@@ -3,7 +3,6 @@
 import Image from "next/image"
 
 import { IoTicket } from "react-icons/io5"
-import { FaPhotoVideo } from "react-icons/fa"
 import { MdRoomPreferences } from "react-icons/md"
 import { BsGlobeAmericas } from "react-icons/bs"
 import { ImFilm } from "react-icons/im"

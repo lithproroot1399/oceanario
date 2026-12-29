@@ -11,6 +11,7 @@ import { FaNetworkWired } from "react-icons/fa6"
 import { GiAquarium } from "react-icons/gi"
 import { AiFillPrinter } from "react-icons/ai"
 import { AiOutlineApple } from "react-icons/ai"
+import { BsGlobeAmericas } from "react-icons/bs"
 
 export default function Service() {
   return (
@@ -25,6 +26,16 @@ export default function Service() {
           >
             <FaMicrosoft className="size-10 text-blue-500" />
             <span className="text-xl font-semibold">MICROSOFT</span>
+          </a>
+
+          <a
+            href="/apple"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
+          >
+            <AiOutlineApple className="size-10 text-blue-500" />
+            <span className="text-xl font-semibold">APPLE</span>
           </a>
 
           <a
@@ -45,16 +56,6 @@ export default function Service() {
           >
             <CiMail className="size-10 text-blue-500" />
             <span className="text-xl font-semibold">MAILBOXES</span>
-          </a>
-
-          <a
-            href="/apple"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
-          >
-            <AiOutlineApple className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">APPLE</span>
           </a>
 
           <a
@@ -83,7 +84,7 @@ export default function Service() {
             rel="noopener noreferrer"
             className="w-full flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
           >
-            <AiFillPrinter className="size-10 text-blue-500" />
+            <BsGlobeAmericas className="size-10 text-blue-500" />
             <span className="text-xl font-semibold">CLARANET</span>
           </a>
 

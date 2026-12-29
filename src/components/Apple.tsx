@@ -12,7 +12,6 @@ import { FaPhotoVideo } from "react-icons/fa"
 import { MdRoomPreferences } from "react-icons/md"
 import { ImFilm } from "react-icons/im"
 import { IoHome } from "react-icons/io5"
-import { IoStorefrontOutline } from "react-icons/io5"
 import { TbLicense } from "react-icons/tb"
 
 export default function Apple() {
