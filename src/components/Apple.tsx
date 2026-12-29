@@ -30,7 +30,7 @@ export default function Apple() {
             <span className="text-xl font-semibold">IPAD</span>
           </a>
           <a
-            href="https://evmanager.efimob.com/login"
+            href="https://intune.microsoft.com/#view/Microsoft_Intune_DeviceSettings/DevicesMacOsMenu/~/macOsDevices"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
@@ -50,7 +50,7 @@ export default function Apple() {
           </a>
 
           <a
-            href="https://alvov3.primaveraspace.com/identity/Account/Login?ReturnUrl=%2Fidentity%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3DOmniaWebApp%26redirect_uri%3Dhttps%253A%252F%252Falvov3.primaveraspace.com%252FOE_ODLFOATLC%252FPRD%252Fauth%26response_type%3Dcode%26scope%3Dopenid%2520email%2520api%2520offline_access%26state%3Dbc59d9aa91124013b4822853f57c4526%26code_challenge%3DGb7xMfk6mAaAEbmyccxpnbeL--YcodnCP6VMlOgPy5A%26code_challenge_method%3DS256%26response_mode%3Dquery"
+            href="https://intune.microsoft.com/#view/Microsoft_Intune_DeviceSettings/AppsIosMenu/~/iosApps"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
@@ -130,7 +130,7 @@ export default function Apple() {
                 playsInline
                 className="mx-auto h-auto w-full max-w-full rounded-3xl object-cover"
               >
-                <source src="/IMAGENS WEBSITE 14.mp4" type="video/mp4" />
+                <source src="/IMAGENS WEBSITE 13.mp4" type="video/mp4" />
                 Seu navegador não suporta vídeos.
               </video>
             </div>

@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 
+import { IoTicket } from "react-icons/io5"
 import { FaPhotoVideo } from "react-icons/fa"
 import { MdRoomPreferences } from "react-icons/md"
 import { BsGlobeAmericas } from "react-icons/bs"
@@ -17,6 +18,16 @@ export default function Webapp() {
     <div className="min-h-screen bg-black p-4">
       <div className="mx-auto flex flex-col gap-6 md:flex-row max-w-7xl">
         <aside className="w-full rounded-3xl bg-white p-6 shadow-lg md:w-1/3">
+          <a
+            href="https://clorian.com/pt-pt/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
+          >
+            <IoTicket className="size-10 text-blue-500" />
+            <span className="text-xl font-semibold">CLORIAN</span>
+          </a>
+
           <a
             href="http://10.2.1.122:8100/index.html#!/login"
             target="_blank"
@@ -85,15 +96,6 @@ export default function Webapp() {
             <span className="text-xl font-semibold">LICENÇAS</span>
           </a>
 
-          <a
-            href="https://admin.exchange.microsoft.com/#/resources/:/ResourceDetails/5a851767-a2cb-4786-bf7f-e44ebfe879c8"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-blue-600 hover:bg-white hover:text-slate-900 transition"
-          >
-            <FaPhotoVideo className="size-10 text-blue-500" />
-            <span className="text-xl font-semibold">GALERIA</span>
-          </a>
           <a
             href="http://localhost:5173/"
             target="_blank"
